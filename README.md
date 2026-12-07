@@ -1,6 +1,9 @@
 <div align="center">
 
 # AI-TE703
+## Daftar Proyek
+- **Sistem Pakar Rekomendasi Karier + BFS** (tugas sebelumnya): lihat folder `search_algorithm/`, `expert_system/`, dan `docs/`
+- **Sistem Rekomendasi Tanaman (Tubes AI + Edge AI)**: lihat folder [`tubes-crop-recommendation/`](tubes-crop-recommendation/)
 
 **Sistem Pakar Rekomendasi Karier · Pathfinding Visualizer**
 
